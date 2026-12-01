@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.XperiaTransfer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sony_blue</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:windowBackground">@color/surface_color</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:fontFamily">@font/sf_pro</item>
+        <item name="fontFamily">@font/sf_pro</item>
+    </style>
+</resources>

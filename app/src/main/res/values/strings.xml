@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Xperia Transfer 2</string>
+    <string name="xperia_wordmark">XPERIA</string>
+    <string name="xperia_open_navigation">Open navigation drawer</string>
+    <string name="xperia_close_navigation">Close navigation drawer</string>
+
+    <string name="welcome_title">Xperia Transfer 2</string>
+    <string name="welcome_subtitle">Transfer your contacts, messages, call log, calendar, photos, videos, music, documents, and apps from your old Android device to your new device quickly and securely.</string>
+    <string name="welcome_terms_note">Supports direct Android-to-Android transfer via Wi-Fi Direct or shared Wi-Fi network.</string>
+    <string name="btn_start">Get started</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_done">Done</string>
+
+    <string name="prepare_title">Prepare your devices</string>
+    <string name="prepare_subtitle">Place both Android devices near each other, turn on Wi-Fi on both devices, and ensure sufficient battery level.</string>
+    <string name="prepare_step_1">1. Install and open Xperia Transfer 2 on both Android devices.</string>
+    <string name="prepare_step_2">2. Turn on Wi-Fi and grant nearby devices &amp; storage permissions.</string>
+    <string name="prepare_step_3">3. Select one device as the Sender (old) and the other as the Receiver (new).</string>
+
+    <string name="mode_title">Select device role</string>
+    <string name="mode_subtitle">What role does this device play in the transfer?</string>
+    <string name="mode_send_title">Send data</string>
+    <string name="mode_send_desc">This is your old Android device containing data to transfer.</string>
+    <string name="mode_receive_title">Receive data</string>
+    <string name="mode_receive_desc">This is your new Android device that will receive the data.</string>
+
+    <string name="pair_title_sender">Find receiving device</string>
+    <string name="pair_title_receiver">Waiting for sender</string>
+    <string name="pair_subtitle_sender">Select the receiving device from the Wi-Fi Direct list or enter its IP address on the same Wi-Fi network.</string>
+    <string name="pair_subtitle_receiver">Keep this screen open. The sender will discover this device or connect using the IP below.</string>
+    <string name="pair_scan_peers">Scan again</string>
+    <string name="pair_manual_ip_hint">Or enter receiver IP (e.g. 192.168.1.15)</string>
+    <string name="pair_connect_ip">Connect IP</string>
+    <string name="pair_status_searching">Searching for nearby devices…</string>
+    <string name="pair_status_listening">Listening for incoming connection…</string>
+    <string name="pair_status_connected">Connected! Syncing transfer session…</string>
+
+    <string name="select_title">Select content to transfer</string>
+    <string name="select_subtitle">Choose the categories you want to copy to your new device.</string>
+    <string name="select_summary_fmt">%1$d selected • %2$s</string>
+    <string name="btn_start_transfer">Start transfer</string>
+
+    <string name="transfer_sending_title">Sending data…</string>
+    <string name="transfer_receiving_title">Receiving &amp; restoring data…</string>
+    <string name="transfer_waiting_manifest">Waiting for sender manifest…</string>
+
+    <string name="result_title">Transfer complete</string>
+    <string name="result_subtitle">Summary of all categories processed in this session.</string>
+
+    <string name="drawer_home">Transfer data</string>
+    <string name="drawer_guide">Preparation guide</string>
+    <string name="drawer_permissions">Check permissions</string>
+    <string name="drawer_about">About Xperia Transfer 2</string>
+    <string name="drawer_open_source">Open Source</string>
+
+    <string name="about_screen_title">About Xperia Transfer 2</string>
+    <string name="about_version_fmt">Version %1$s (Build %2$d)</string>
+    <string name="about_description">Xperia Transfer 2 allows you to transfer data from your previous iPhone or Android smartphone when you switch to a Sony Xperia.</string>
+    <string name="about_supported_contents_subtitle">Transferable data</string>
+    <string name="about_supported_contents_body">- Photos\n- Videos\n- Music\n- Documents (Only from Android smartphones)\n- Contacts\n- Call history (Only from Android smartphones)\n- Messages (SMS/MMS)\n- Calendar\n- Settings (Only from another Xperia)\n- Installed apps (APK via Quick Share)</string>
+    <string name="about_supported_contents_additional_info">*DRM protected data cannot be transferred.\n*From iCloud, you cannot transfer music or messages.\n*From an Android smartphone via USB, files larger than 4GB cannot be transferred.\n*From an iPhone running iOS11 or an earlier version, photo and video cannot be transferred via USB.\n*Documents can only be transferred if both devices are running Android 10 or an earlier version.\n*Only files saved in the internal storage can be transferred.\n*The transferred data will not be stored on the server.</string>
+    <string name="about_transfer_methods_subtitle">Transfer methods</string>
+    <string name="about_transfer_methods_body">- Transfer from Android smartphone to Xperia: Wi-Fi Direct, Local Wi-Fi, USB\n- Transfer from iPhone to Xperia: USB, iCloud</string>
+    <string name="about_transfer_methods_additional_info">*When transferring through USB, you need a USB OTG adapter or another cable that can connect the two devices.</string>
+    <string name="about_supported_devices_subtitle">Supported devices</string>
+    <string name="about_supported_devices_body">- Receiving: Xperia 1 III, Xperia 5 III, Xperia PRO-I, Xperia 10 III, Xperia Ace II, Xperia 1 II, Xperia 10 II, Xperia 5 II, Xperia 1, Xperia 5, Xperia PRO, and modern Xperia / Android devices\n- Sending:\n - Android smartphones with Android 6.0 or higher\n - iPhones with iOS 9.0 or higher</string>
+    <string name="about_notes_subtitle">Note</string>
+    <string name="about_notes_body">- The type of data that can be transferred varies depending on the type of device and transfer method. Check what content can be transferred from the app screen.\n- Confirm results after transferring important content.\n- Data synced with online services such as contacts or calendar might not be transferred.</string>
+    <string name="about_trademarks_subtitle">Trademark</string>
+    <string name="about_trademarks_body">- Android is a registered trademark of Google LLC\n- iPhone is a registered trademark of Apple Inc.\n- IOS is a trademark or registered trademark of Cisco in the U.S. and other countries and is used under license.</string>
+    <string name="label_open_source_label">Open source licenses</string>
+    <string name="open_source_entry_subtitle">View third-party software notices and licenses</string>
+    <string name="open_source_intro">The product includes the following open-source software components and libraries:</string>
+</resources>

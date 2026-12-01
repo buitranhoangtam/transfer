@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sony_blue">#246FEF</color>
+    <color name="sony_blue_dark">#1C4783</color>
+    <color name="sony_blue_disabled">#61246FEF</color>
+    <color name="sony_teal">#008577</color>
+    <color name="sony_green">#87B304</color>
+    <color name="sony_red">#FF2020</color>
+
+    <color name="surface_color">#FAFAFA</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="border_color">#1F000000</color>
+    <color name="primary_text_color">#DE000000</color>
+    <color name="secondary_text_color">#8A000000</color>
+    <color name="option_text_light">#FFFFFF</color>
+    <color name="progress_track">#FFE0E0E0</color>
+</resources>
