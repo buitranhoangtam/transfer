@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_transfer"
+        android:icon="@drawable/ic_drawer_transfer"
+        android:title="@string/drawer_home" />
+    <item
+        android:id="@+id/nav_throw_id"
+        android:icon="@drawable/playanywhere_devicecard_throw_icn"
+        android:title="@string/drawer_throw_id" />
+    <item
+        android:id="@+id/nav_guide"
+        android:icon="@drawable/ic_drawer_guide"
+        android:title="@string/drawer_guide" />
+    <item
+        android:id="@+id/nav_permissions"
+        android:icon="@drawable/ic_drawer_permissions"
+        android:title="@string/drawer_permissions" />
+    <item
+        android:id="@+id/nav_about"
+        android:icon="@drawable/ic_drawer_about"
+        android:title="@string/drawer_about" />
+    <item
+        android:id="@+id/nav_open_source"
+        android:icon="@drawable/ic_drawer_open_source"
+        android:title="@string/drawer_open_source" />
+</menu>

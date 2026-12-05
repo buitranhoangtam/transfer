@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-1:/values-zh/values-zh.xml",
+            "map": [
+                {
+                    "source": "D:\\seaso\\.gradle\\caches\\9.8.2\\transforms\\e65a0ea4c02e3f956d01aa7c62e4ce50\\transformed\\liquidglass-release\\res\\values-zh\\values-zh.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "70",
+                        "endOffsets": "121"
+                    }
+                }
+            ]
+        }
+    ]
+}

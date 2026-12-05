@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_drawer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:id="@+id/main_coordinator"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/surface_color"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <!-- Backdrop source MUST NOT contain LiquidGlassView children -->
+        <FrameLayout
+            android:id="@+id/main_content_source"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/surface_color">
+
+            <ImageView
+                android:id="@+id/backdrop_illustration"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:alpha="0.72"
+                android:importantForAccessibility="no"
+                android:scaleType="centerCrop" />
+
+            <View
+                android:id="@+id/backdrop_dark_scrim"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#CC000000" />
+
+            <FrameLayout
+                android:id="@+id/fragment_container"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <ImageView
+                android:id="@+id/drawer_header_anchor"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="top|start"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="40dp"
+                android:importantForAccessibility="no"
+                android:visibility="invisible" />
+        </FrameLayout>
+
+        <!-- Persistent Morphing Pill + Circle Bottom Chrome (GAW 2.0: 66dp height, 12dp gap) -->
+        <LinearLayout
+            android:id="@+id/floating_chrome_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="12dp"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="12dp">
+
+            <com.example.liquidglass.LiquidGlassView
+                android:id="@+id/left_circle_glass"
+                android:layout_width="66dp"
+                android:layout_height="66dp"
+                android:layout_marginEnd="12dp"
+                android:clickable="true"
+                android:elevation="4dp"
+                android:focusable="true"
+                app:bevelWidth="0dp"
+                app:blurAmount="0.06"
+                app:cornerRadius="33dp"
+                app:dispersionStrength="0.0"
+                app:glassMaterial="regular"
+                app:refractionHeight="0dp">
+
+                <ImageView
+                    android:id="@+id/left_circle_icon"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/xperia_open_navigation"
+                    android:padding="20dp"
+                    android:scaleType="centerInside" />
+            </com.example.liquidglass.LiquidGlassView>
+
+            <FrameLayout
+                android:id="@+id/center_pill_container"
+                android:layout_width="0dp"
+                android:layout_height="66dp"
+                android:layout_weight="1"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <View
+                    android:id="@+id/center_pill_shadow"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:elevation="4dp" />
+
+                <com.example.liquidglass.LiquidGlassView
+                    android:id="@+id/center_pill_glass"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:elevation="4dp"
+                    app:bevelWidth="0dp"
+                    app:blurAmount="0.06"
+                    app:cornerRadius="33dp"
+                    app:dispersionStrength="0.0"
+                    app:glassMaterial="regular"
+                    app:refractionHeight="0dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:paddingHorizontal="8dp">
+
+                        <LinearLayout
+                            android:id="@+id/pill_home_tabs"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:paddingVertical="6dp">
+
+                            <TextView
+                                android:id="@+id/tab_transfer"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:text="Transfer"
+                                android:textColor="@color/primary_text_color"
+                                android:textSize="13sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tab_quick_share"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:text="Quick Share"
+                                android:textColor="@color/secondary_text_color"
+                                android:textSize="13sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/pill_step_info"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:paddingHorizontal="8dp"
+                            android:visibility="gone">
+
+                            <TextView
+                                android:id="@+id/pill_title_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:text="@string/app_name"
+                                android:textColor="@color/primary_text_color"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/pill_subtitle_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:text="@string/btn_start"
+                                android:textColor="@color/secondary_text_color"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <!-- Picker summary mode (GAW 2.0: summary + integrated Search trigger) -->
+                        <LinearLayout
+                            android:id="@+id/pill_picker_summary"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:paddingStart="12dp"
+                            android:paddingEnd="4dp"
+                            android:visibility="gone">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:id="@+id/pill_picker_title"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:ellipsize="end"
+                                    android:maxLines="1"
+                                    android:text="Select apps"
+                                    android:textColor="@color/primary_text_color"
+                                    android:textSize="14sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/pill_picker_subtitle"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:ellipsize="end"
+                                    android:maxLines="1"
+                                    android:text="0 selected"
+                                    android:textColor="@color/secondary_text_color"
+                                    android:textSize="12sp" />
+                            </LinearLayout>
+
+                            <ImageButton
+                                android:id="@+id/btn_pill_search"
+                                android:layout_width="42dp"
+                                android:layout_height="42dp"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:contentDescription="Search installed apps"
+                                android:padding="9dp"
+                                android:scaleType="centerInside"
+                                android:src="@drawable/ic_nav_search" />
+                        </LinearLayout>
+
+                        <!-- Picker expanded search mode (GAW 2.0: full-width 58dp pill above IME) -->
+                        <LinearLayout
+                            android:id="@+id/pill_picker_search"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:paddingStart="12dp"
+                            android:paddingEnd="4dp"
+                            android:visibility="gone">
+
+                            <ImageView
+                                android:id="@+id/pill_search_icon"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:contentDescription="@null"
+                                android:src="@drawable/ic_nav_search" />
+
+                            <EditText
+                                android:id="@+id/pill_search_input"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_marginStart="8dp"
+                                android:layout_weight="1"
+                                android:background="@null"
+                                android:hint="Filter installed apps..."
+                                android:imeOptions="actionSearch"
+                                android:inputType="text"
+                                android:maxLines="1"
+                                android:textColor="@color/primary_text_color"
+                                android:textColorHint="@color/secondary_text_color"
+                                android:textSize="14sp" />
+
+                            <ImageButton
+                                android:id="@+id/btn_pill_search_close"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:background="?attr/selectableItemBackgroundBorderless"
+                                android:contentDescription="Close search"
+                                android:padding="10dp"
+                                android:scaleType="centerInside"
+                                android:src="@drawable/ic_nav_close" />
+                        </LinearLayout>
+                    </FrameLayout>
+                </com.example.liquidglass.LiquidGlassView>
+            </FrameLayout>
+
+            <com.example.liquidglass.LiquidGlassView
+                android:id="@+id/right_circle_glass"
+                android:layout_width="66dp"
+                android:layout_height="66dp"
+                android:layout_marginStart="12dp"
+                android:clickable="true"
+                android:elevation="4dp"
+                android:focusable="true"
+                app:bevelWidth="0dp"
+                app:blurAmount="0.06"
+                app:cornerRadius="33dp"
+                app:dispersionStrength="0.0"
+                app:glassMaterial="regular"
+                app:refractionHeight="0dp">
+
+                <ImageView
+                    android:id="@+id/right_circle_icon"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/btn_continue"
+                    android:padding="20dp"
+                    android:scaleType="centerInside" />
+            </com.example.liquidglass.LiquidGlassView>
+        </LinearLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <FrameLayout
+        android:id="@+id/main_drawer_glass"
+        android:layout_width="280dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start">
+
+        <com.google.android.material.navigation.NavigationView
+            android:id="@+id/main_drawer_navigation"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="96dp"
+            android:background="@android:color/transparent"
+            app:elevation="0dp"
+            app:menu="@menu/drawer_menu" />
+    </FrameLayout>
+</androidx.drawerlayout.widget.DrawerLayout>

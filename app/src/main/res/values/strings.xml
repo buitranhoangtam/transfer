@@ -51,10 +51,26 @@
     <string name="result_subtitle">Summary of all categories processed in this session.</string>
 
     <string name="drawer_home">Transfer data</string>
+    <string name="drawer_throw_id">ThrowID™</string>
     <string name="drawer_guide">Preparation guide</string>
     <string name="drawer_permissions">Check permissions</string>
     <string name="drawer_about">About Xperia Transfer 2</string>
     <string name="drawer_open_source">Open Source</string>
+
+    <string name="throwid_title">ThrowID™</string>
+    <string name="throwid_subtitle">Real-time Wi-Fi screen sharing &amp; remote control with 60s rotating 6-digit PIN</string>
+    <string name="throwid_host_card_title">Share This Screen (Host)</string>
+    <string name="throwid_refresh_pin">Refresh</string>
+    <string name="throwid_start_sharing">Start Sharing</string>
+    <string name="throwid_stop_sharing">Stop Sharing</string>
+    <string name="throwid_remote_permission">Remote Ctrl</string>
+    <string name="throwid_viewer_card_title">View &amp; Control Device (Viewer)</string>
+    <string name="throwid_viewer_card_desc">Tap a nearby device on the same Wi-Fi and enter its 6-digit ThrowID™ code.</string>
+    <string name="throwid_scanning_peers">Searching for ThrowID™ hosts on local Wi-Fi…</string>
+    <string name="throwid_connect_watch">Connect &amp; Watch Realtime</string>
+    <string name="throwid_disconnect">Disconnect</string>
+    <string name="throwid_accessibility_label">Xperia ThrowID™ Remote Control</string>
+    <string name="throwid_accessibility_desc">Allows paired ThrowID™ viewer devices on your local Wi-Fi to send touch gestures and navigation actions to this device.</string>
 
     <string name="about_screen_title">About Xperia Transfer 2</string>
     <string name="about_version_fmt">Version %1$s (Build %2$d)</string>

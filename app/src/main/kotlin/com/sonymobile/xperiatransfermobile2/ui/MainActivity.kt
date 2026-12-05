@@ -45,6 +45,7 @@ import com.sonymobile.xperiatransfermobile2.ui.fragments.HomePagerFragment
 import com.sonymobile.xperiatransfermobile2.ui.fragments.OpenSourceFragment
 import com.sonymobile.xperiatransfermobile2.ui.fragments.PrepareDevicesFragment
 import com.sonymobile.xperiatransfermobile2.ui.fragments.SenderReceiverFragment
+import com.sonymobile.xperiatransfermobile2.ui.fragments.ThrowIdFragment
 import com.sonymobile.xperiatransfermobile2.ui.fragments.TransferProgressFragment
 import com.sonymobile.xperiatransfermobile2.ui.fragments.TransferResultFragment
 import com.sonymobile.xperiatransfermobile2.ui.fragments.WifiPairFragment
@@ -61,6 +62,7 @@ class MainActivity : AppCompatActivity() {
         SELECT_CONTENT,
         PROGRESS,
         RESULT,
+        THROW_ID,
         ABOUT,
         OPEN_SOURCE
     }
@@ -264,6 +266,7 @@ class MainActivity : AppCompatActivity() {
             binding.mainDrawer.closeDrawer(binding.mainDrawerGlass)
             when (item.itemId) {
                 R.id.nav_transfer -> navigateTo(Step.MODE)
+                R.id.nav_throw_id -> navigateTo(Step.THROW_ID)
                 R.id.nav_guide -> navigateTo(Step.PREPARE)
                 R.id.nav_permissions -> requestAllTransferPermissions()
                 R.id.nav_about -> navigateTo(Step.ABOUT)
@@ -310,6 +313,7 @@ class MainActivity : AppCompatActivity() {
             Step.SELECT_CONTENT -> ContentSelectFragment()
             Step.PROGRESS -> TransferProgressFragment()
             Step.RESULT -> TransferResultFragment()
+            Step.THROW_ID -> ThrowIdFragment()
             Step.ABOUT -> AboutFragment()
             Step.OPEN_SOURCE -> OpenSourceFragment()
         }
@@ -491,6 +495,11 @@ class MainActivity : AppCompatActivity() {
                 binding.pillSubtitleText.text = "Session finished"
                 animateRightCircle(visible = true, iconRes = R.drawable.ic_nav_check)
             }
+            Step.THROW_ID -> {
+                binding.pillTitleText.text = getString(R.string.throwid_title)
+                binding.pillSubtitleText.text = "Screen share & Remote"
+                animateRightCircle(visible = false, iconRes = R.drawable.ic_nav_next)
+            }
             Step.ABOUT -> {
                 binding.pillTitleText.text = getString(R.string.about_screen_title)
                 binding.pillSubtitleText.text = "App information"
@@ -658,6 +667,7 @@ class MainActivity : AppCompatActivity() {
             Step.SELECT_CONTENT -> R.drawable.ill_select_data
             Step.PROGRESS -> R.drawable.ill_android_transferring
             Step.RESULT -> R.drawable.ill_transfer_complete
+            Step.THROW_ID -> R.drawable.ill_find_device
             Step.ABOUT -> R.drawable.ill_about_hero
             Step.OPEN_SOURCE -> R.drawable.ill_open_source_hero
         }

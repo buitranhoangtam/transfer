@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_throw_id.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_throw_id.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_sender_receiver.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_sender_receiver.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_transfer_progress.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_transfer_progress.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\item_content_category.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\item_content_category.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_welcome.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_welcome.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_prepare_devices.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_prepare_devices.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\dialog_incoming_quick_share.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\dialog_incoming_quick_share.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_quick_share.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_quick_share.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_wifi_pair.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_wifi_pair.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_transfer_result.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_transfer_result.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_app_picker.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_app_picker.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_about.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_about.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_content_select.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_content_select.xml"
+    },
+    {
+        "merged": "com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:/layout/fragment_throw_id.xml",
+        "source": "com.sonymobile.xperiatransfermobile2.app-main-5:/layout/fragment_throw_id.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\item_peer_device.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\item_peer_device.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\dialog_app_picker.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\dialog_app_picker.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\item_installed_app.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\item_installed_app.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\item_throw_peer.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\item_throw_peer.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_home_pager.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_home_pager.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\activity_throw_viewer.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\activity_throw_viewer.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\fragment_open_source.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\fragment_open_source.xml"
+    },
+    {
+        "merged": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-mergeDebugResources-2:\\layout\\activity_main.xml",
+        "source": "D:\\seaso\\.gradle\\daemon\\9.8.2\\com.sonymobile.xperiatransfermobile2.app-main-5:\\layout\\activity_main.xml"
+    }
+]

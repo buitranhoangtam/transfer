@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="border_color">#26FFFFFF</color>
+    <color name="card_surface">#99141418</color>
+    <color name="primary_text_color">#FFFFFFFF</color>
+    <color name="progress_track">#FF333333</color>
+    <color name="secondary_text_color">#B3FFFFFF</color>
+    <color name="surface_color">#000000</color>
+</resources>
